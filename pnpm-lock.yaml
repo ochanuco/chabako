@@ -12,8 +12,8 @@ importers:
         specifier: ^4.13.4
         version: 4.13.20
       postal-mime:
-        specifier: ^2.4.4
-        version: 2.7.6
+        specifier: ^4.0.0
+        version: 4.2.1
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.4.4
@@ -775,8 +775,9 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postal-mime@2.7.6:
-    resolution: {integrity: sha512-UUlyE2KlxmvwMGq060onF/VWU3zD6dVW31FwokQ5v26jWd35fbs2MoTFzh+jXnPwAyV2MULMKXcBInGOl5TO6Q==}
+  postal-mime@4.2.1:
+    resolution: {integrity: sha512-uFQnu6TPJe5IGzj3ZIjzAYCk7qnVYM3KFvo0JpRFftJKtxJcUSMgTaWsIXDakTKfN71fUULhjNNVbNonim5f0Q==}
+    engines: {node: '>=20'}
 
   postcss@8.5.34:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
@@ -1516,7 +1517,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postal-mime@2.7.6: {}
+  postal-mime@4.2.1: {}
 
   postcss@8.5.34:
     dependencies:
